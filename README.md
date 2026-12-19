@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@gregberge](https://github.com/gregberge) in [gregberge/twc](https://github.com/gregberge/twc).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 ![TWC — Supercharge React + Tailwind CSS](.github/assets/banner.png "TWC — Supercharge React + Tailwind CSS")
 
 <p align="center">
